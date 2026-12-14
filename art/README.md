@@ -7,6 +7,7 @@ coleta termina.
 | Arquivo | Tamanho | Onde é usado |
 |---|---|---|
 | [`avatar-1024.png`](avatar-1024.png) | 1024×1024 | Original, de onde saem os outros tamanhos |
+| [`avatar-4096x4096.png`](avatar-4096x4096.png) | 4096×4096 | Master do avatar, ampliado do original |
 | [`avatar-256.png`](avatar-256.png) | 256×256 | Avatar do projeto no GitLab |
 | [`social-preview-1280x640.png`](social-preview-1280x640.png) | 1280×640 | *Social preview* do GitHub, a imagem que aparece quando o link é compartilhado |
 | [`social-preview-4320x2160.png`](social-preview-4320x2160.png) | 4320×2160 | Master do banner, para recortes e impressão |
